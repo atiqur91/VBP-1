@@ -265,6 +265,10 @@ h1, h2, h3, .serif {
   justify-content: flex-end;
   gap: 28px;
 }
+.header-cta {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
 .site-header.scrolled .header-cta {
   color: var(--brand);
   border-color: var(--brand);
